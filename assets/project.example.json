@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "project_name": "家庭成长纪念片示例",
+  "mode": "main_film",
+  "event": "成长记录",
+  "source_dir": "E:/path/to/source",
+  "work_dir": "E:/path/to/project/work",
+  "output_dir": "E:/path/to/project/outputs",
+  "facts_file": "E:/path/to/project/facts.md",
+  "storyboard_file": "E:/path/to/project/storyboard.md",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "background": "#F6F1E8",
+  "text_color": "#332E2A",
+  "accent_color": "#A66B45",
+  "font_path": "",
+  "audio": "E:/path/to/approved-music.wav",
+  "output_name": "family_memory_v1.mp4",
+  "slides": [
+    {
+      "id": "s01",
+      "kind": "title",
+      "duration": 4,
+      "eyebrow": "家庭纪念",
+      "title": "一起长大的日子",
+      "body": ["把日常留在这里。"],
+      "images": []
+    },
+    {
+      "id": "s02",
+      "kind": "single",
+      "duration": 6,
+      "eyebrow": "第一阶段",
+      "title": "第一次见面",
+      "body": ["照片配文必须来自已确认事实。"],
+      "date_label": "2026.01.01",
+      "images": ["E:/path/to/photo-01.jpg"],
+      "fit": "contain"
+    },
+    {
+      "id": "s03",
+      "kind": "duo",
+      "duration": 6,
+      "eyebrow": "日常",
+      "title": "小小的表情",
+      "body": ["两张照片共享一个短段落，避免堆字。"],
+      "images": [
+        "E:/path/to/photo-02.jpg",
+        "E:/path/to/photo-03.jpg"
+      ],
+      "fit": "cover"
+    }
+  ]
+}
+
